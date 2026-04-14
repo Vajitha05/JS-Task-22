@@ -1,0 +1,38 @@
+1.Create an object with name, age, and method sayHello().
+
+Ans:    const person = {
+  name: "Vajitha",
+  age: 25,
+  
+  sayHello: function() {
+    console.log("Hello, my name is " + this.name);
+  }
+};
+person.sayHello();
+
+Output: Hello, my name is Vajitha
+
+2.Access and modify object properties.
+
+Ans: const person = {
+  name: "Vajitha",
+  age: 25
+};
+person.age = 30;
+
+console.log(person);
+
+Output: { name: "Vajitha", age: 30 }
+
+3.Call an object method.
+
+Ans:  const person = {
+  name: "Vajitha",
+  
+  sayHello() {
+    console.log("Hello " + this.name);
+  }
+};
+person.sayHello();
+
+Output: Hello Vajitha
